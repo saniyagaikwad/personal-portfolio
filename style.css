@@ -446,6 +446,11 @@ footer {
    12. TABLET RESPONSIVE
 ===================================== */
 
+
+/* =====================================
+   12. TABLET RESPONSIVE
+===================================== */
+
 @media (max-width: 900px) {
 
     .hero {
@@ -454,9 +459,8 @@ footer {
     }
 
     .hero-image .profile-image {
-    width: 240px;
-    height: 240px;
-}
+        width: 240px;
+        height: 240px;
     }
 
     .project-grid {
@@ -480,6 +484,8 @@ footer {
         width: 240px;
         height: 240px;
     }
+}
+
 
 /* =====================================
    13. MOBILE RESPONSIVE
