@@ -385,46 +385,89 @@ header {
 }
 
 /* =====================================
-   10. CONTACT PAGE
+   CONTACT PAGE DESIGN
 ===================================== */
 
-.contact-form {
-    max-width: 650px;
-    margin: 40px auto;
+.content-section {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 35px 25px;
     background: var(--surface);
-    padding: 30px;
-    border-radius: 18px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
     box-shadow: var(--shadow);
 }
 
-.contact-form label {
-    display: block;
-    margin-top: 15px;
-    font-weight: bold;
+.content-section h1 {
+    text-align: center;
+    color: var(--text);
+    margin-bottom: 15px;
 }
 
-.contact-form input,
-.contact-form textarea {
+.content-section > p {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.form-group input,
+.form-group textarea {
     width: 100%;
-    padding: 14px;
-    margin-top: 8px;
+    padding: 12px;
     border: 1px solid var(--border);
     border-radius: 8px;
     background: var(--background);
     color: var(--text);
+    font: inherit;
 }
 
-.contact-form textarea {
-    resize: vertical;
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
 }
 
-.contact-form button {
-    margin-top: 20px;
+#contact-form .btn {
+    align-self: flex-start;
+    cursor: pointer;
 }
 
 #form-status {
-    color: var(--primary);
-    margin-top: 15px;
+    color: var(--text);
+}
+
+.site-footer {
+    text-align: center;
+}
+
+/* MOBILE CONTACT PAGE */
+
+@media (max-width: 600px) {
+    .content-section {
+        margin: 25px 15px;
+        padding: 25px 18px;
+    }
+
+    #contact-form .btn {
+        width: 100%;
+    }
 }
 
 /* =====================================
