@@ -1,6 +1,6 @@
 
 /* =====================================
-   1. CSS VARIABLES - LIGHT THEME
+    CSS VARIABLES - LIGHT THEME
 ===================================== */
 
 :root {
@@ -28,7 +28,7 @@
 }
 
 /* =====================================
-   2. RESET AND GLOBAL STYLING
+    RESET AND GLOBAL STYLING
 ===================================== */
 
 * {
@@ -69,7 +69,7 @@ textarea {
 }
 
 /* =====================================
-   3. HEADER AND NAVIGATION
+    HEADER AND NAVIGATION
 ===================================== */
 
 header {
@@ -138,7 +138,7 @@ header {
 }
 
 /* =====================================
-   4. HOME HERO SECTION
+    HOME HERO SECTION
 ===================================== */
 
 .hero {
@@ -181,7 +181,7 @@ header {
 }
 
 /* =====================================
-   5. PROFILE PHOTO
+  PROFILE PHOTO
 ===================================== */
 
 
@@ -210,7 +210,7 @@ header {
 
 
 /* =====================================
-   6. BUTTONS
+    BUTTONS
 ===================================== */
 
 .hero-buttons {
@@ -245,7 +245,7 @@ header {
 }
 
 /* =====================================
-   7. SKILLS SECTION
+    SKILLS SECTION
 ===================================== */
 
 .skills,
@@ -274,115 +274,113 @@ header {
 }
 
 /* =====================================
-   8. PROJECT SECTION
-===================================== */
-
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    margin-top: 30px;
-}
-
-.card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    padding: 28px;
-    border-radius: 18px;
-    box-shadow: var(--shadow);
-    transition: transform 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-7px);
-}
-
-.card h2,
-.card h3 {
-    color: var(--primary);
-    margin-bottom: 12px;
-}
-
-.card p {
-    color: var(--muted);
-    margin-bottom: 12px;
-}
-
-.card a {
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.project-icon {
-    font-size: 40px;
-    margin-bottom: 15px;
-}
-
-/* =====================================
-   9. ABOUT PAGE
+    PROJECTS PAGE DESIGN
 ===================================== */
 
 .page-container {
-    width: 100%;
     max-width: 1100px;
-    min-height: 70vh;
     margin: 0 auto;
-    padding: 70px 25px;
+    padding: 60px 20px;
 }
 
-.page-container > h1 {
+.page-container h1 {
     text-align: center;
-    font-size: 42px;
+    font-size: 36px;
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.page-container h1 span {
+    color: var(--primary);
 }
 
 .section-description {
     text-align: center;
     color: var(--muted);
-    margin-top: 10px;
+    font-size: 17px;
+    margin-bottom: 40px;
 }
 
-/* About layout */
+/* PROJECT GRID */
 
-.about-layout {
+.project-grid {
     display: grid;
-    grid-template-columns: 300px minmax(0, 1fr);
-    gap: 45px;
-    align-items: start;
-    margin: 45px auto 30px;
-    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
 }
 
-/* About profile image */
+/* PROJECT CARDS */
 
-.about-photo .profile-image {
-    width: 300px;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 50%;
-    display: block;
+.project-grid .card {
+    background: var(--surface);
+    color: var(--text);
+    padding: 30px 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
     box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
 }
 
-/* About text */
-
-.about-layout > div {
-    width: 100%;
-    max-width: 650px;
+.project-grid .card:hover {
+    transform: translateY(-8px);
 }
 
-.about-layout h2 {
+/* PROJECT ICON */
+
+.project-icon {
+    font-size: 40px;
+    margin-bottom: 18px;
+}
+
+/* PROJECT TITLES */
+
+.project-grid .card h2 {
+    font-size: 21px;
     color: var(--primary);
-    margin: 15px 0 10px;
+    margin-bottom: 15px;
 }
 
-.about-layout h2:first-child {
-    margin-top: 0;
-}
+/* PROJECT DESCRIPTION */
 
-.about-layout p {
+.project-grid .card p {
+    font-size: 15px;
+    line-height: 1.7;
     color: var(--muted);
     margin-bottom: 12px;
 }
+
+.project-grid .card strong {
+    color: var(--text);
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .page-container {
+        padding: 35px 15px;
+    }
+
+    .page-container h1 {
+        font-size: 28px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-grid .card {
+        padding: 22px;
+    }
+}
+
 
 /* =====================================
    CONTACT PAGE DESIGN
@@ -471,7 +469,7 @@ header {
 }
 
 /* =====================================
-   11. FOOTER
+    FOOTER
 ===================================== */
 
 footer {
@@ -486,12 +484,7 @@ footer {
 }
 
 /* =====================================
-   12. TABLET RESPONSIVE
-===================================== */
-
-
-/* =====================================
-   12. TABLET RESPONSIVE
+   TABLET RESPONSIVE
 ===================================== */
 
 @media (max-width: 900px) {
@@ -531,7 +524,7 @@ footer {
 
 
 /* =====================================
-   13. MOBILE RESPONSIVE
+    MOBILE RESPONSIVE
 ===================================== */
 
 @media (max-width: 650px) {
@@ -611,7 +604,7 @@ footer {
 }
 
 /* =====================================
-   14. ACCESSIBILITY
+    ACCESSIBILITY
 ===================================== */
 
 button:focus-visible,
