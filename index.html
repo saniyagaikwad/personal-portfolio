@@ -4,61 +4,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Welcome to my personal portfolio. Explore my education, skills and projects.">
-    <meta name="author" content="Your Name">
-    <meta name="robots" content="index, follow">
-    <title>Home | My Personal Portfolio</title>
+    <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
 
-<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">MyPortfolio.</a>
 
-<header class="site-header">
-    <nav class="navbar" aria-label="Main navigation">
-        <a class="logo" href="index.html">My Portfolio</a>
-        <button class="menu-toggle" aria-expanded="false"
-                aria-controls="nav-links" aria-label="Open navigation">
-            Menu
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
         </button>
-        <ul id="nav-links">
+
+        <ul class="nav-links" id="nav-links">
             <li><a href="index.html" aria-current="page">Home</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a href="skills.html">Skills</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
+
+        <button id="theme-toggle" class="theme-btn">
+            🌙 Dark Mode
+        </button>
     </nav>
 </header>
 
-<main id="main">
-    <section class="hero">
-        <div class="hero-content">
-            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-            <h1>Hello, I'm Your Name</h1>
-            <h2>B.Sc. Computer Science Student</h2>
-            <p>
-                I am passionate about technology, programming,
-                web development and creating innovative solutions.
-            </p>
+<main>
+
+<section class="hero">
+
+    <div class="hero-content">
+        <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Saniya Gaikwad</span></h1>
+
+        <h2>B.Sc. Computer Science Student</h2>
+
+        <p>
+            I am passionate about web development,
+            programming and technology. I enjoy
+            creating beautiful and responsive websites.
+        </p>
+
+        <div class="hero-buttons">
             <a href="projects.html" class="btn">View My Projects</a>
             <a href="contact.html" class="btn btn-outline">Contact Me</a>
         </div>
-    </section>
+    </div>
 
-    <section class="content-section">
-        <h2>Welcome to My Website</h2>
-        <p>
-            Explore my academic journey, technical skills,
-            projects and interests through my personal portfolio.
-        </p>
-    </section>
+    <div class="hero-image">
+      <img src="./images/myphoto.jpg"
+         alt="My Profile Photo"
+         class="profile-image">
+</div>
+
+</section>
+
+<section class="skills">
+    <h2>My Skills</h2>
+
+    <div class="skill-grid">
+        <article class="card">HTML5</article>
+        <article class="card">CSS3</article>
+        <article class="card">JavaScript</article>
+        <article class="card">Python</article>
+        <article class="card">Java</article>
+        <article class="card">Database</article>
+    </div>
+</section>
+
+<section class="home-projects">
+    <h2>Featured Projects</h2>
+
+    <div class="project-grid">
+        <article class="card">
+            <h3>Academic Dataset Generator</h3>
+            <p>A website to generate and protect academic data.</p>
+            <a href="projects.html">Learn More →</a>
+        </article>
+
+        <article class="card">
+            <h3>Alumni Portal</h3>
+            <p>A platform connecting students and alumni.</p>
+            <a href="projects.html">Learn More →</a>
+        </article>
+
+        <article class="card">
+            <h3>Data Analytics</h3>
+            <p>A project for visualizing and analyzing data.</p>
+            <a href="projects.html">Learn More →</a>
+        </article>
+    </div>
+</section>
+
 </main>
 
-<footer class="site-footer">
-    <p>&copy; 2026 Your Name. All rights reserved.</p>
+<footer>
+    <p>© 2026 Your Name | Personal Portfolio</p>
 </footer>
 
 </body>
 </html>
+
