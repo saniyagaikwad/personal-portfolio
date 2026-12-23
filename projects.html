@@ -13,14 +13,14 @@
 
 <a class="skip-link" href="#main">Skip to main content</a>
 
-<header class="site-header">
+<header>
     <nav class="navbar" aria-label="Main navigation">
         <a class="logo" href="index.html">My Portfolio</a>
         <button class="menu-toggle" aria-expanded="false"
                 aria-controls="nav-links" aria-label="Open navigation">
             Menu
         </button>
-        <ul id="nav-links">
+       <ul class="nav-links" id="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="skills.html">Skills</a></li>
@@ -30,11 +30,19 @@
     </nav>
 </header>
 
-<main id="main">
-    <section class="content-section">
-        <h1>My Projects</h1>
 
-        <article class="project-card">
+<main id="main" class="page-container">
+
+    <h1>My <span>Projects</span></h1>
+
+    <p class="section-description">
+        Some of my academic and creative work.
+    </p>
+
+    <section class="project-grid" aria-label="My projects">
+
+        <article class="card">
+            <div class="project-icon" aria-hidden="true">💻</div>
             <h2>Personal Portfolio Website</h2>
             <p>
                 A responsive personal portfolio developed
@@ -43,7 +51,8 @@
             <p><strong>Technology:</strong> HTML, CSS, JavaScript</p>
         </article>
 
-        <article class="project-card">
+        <article class="card">
+            <div class="project-icon" aria-hidden="true">🎓</div>
             <h2>Academic Dataset Generator</h2>
             <p>
                 A web application for generating academic
@@ -53,7 +62,8 @@
                 Node.js, Express and MongoDB</p>
         </article>
 
-        <article class="project-card">
+        <article class="card">
+            <div class="project-icon" aria-hidden="true">🌐</div>
             <h2>Information Website</h2>
             <p>
                 An informative website designed to present
@@ -61,6 +71,7 @@
             </p>
             <p><strong>Technology:</strong> HTML and CSS</p>
         </article>
+
     </section>
 </main>
 
